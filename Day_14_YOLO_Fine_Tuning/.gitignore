@@ -1,0 +1,10 @@
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Original pretrained weights
+yolov8n.pt
+yolo11n.pt
+
+# Keep only the best trained checkpoint
+runs/detect/runs/day14/yolo_finetuning/weights/last.pt

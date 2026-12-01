@@ -1,0 +1,23 @@
+
+experiment_name: Day_14_YOLO_Fine_Tuning
+
+model: yolov8n.pt
+pretrained: true
+
+dataset: coco8.yaml
+
+training:
+  epochs: 3
+  image_size: 320
+  batch_size: 2
+  device: 0
+  workers: 0
+  seed: 42
+  deterministic: true
+
+output:
+  project: runs/day14
+  name: yolo_finetuning
+
+purpose: Small controlled transfer learning experiment
+

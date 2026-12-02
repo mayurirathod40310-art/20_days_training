@@ -1,0 +1,12 @@
+image,class,confidence,observation
+000000000036.jpg,umbrella,0.9475,Predicted detection; compare with ground truth to verify
+000000000036.jpg,person,0.8955,Predicted detection; compare with ground truth to verify
+000000000036.jpg,handbag,0.3557,Predicted detection; compare with ground truth to verify
+000000000042.jpg,cat,0.299,Predicted detection; compare with ground truth to verify
+000000000049.jpg,person,0.4139,Predicted detection; compare with ground truth to verify
+000000000049.jpg,horse,0.347,Predicted detection; compare with ground truth to verify
+000000000049.jpg,person,0.3115,Predicted detection; compare with ground truth to verify
+000000000049.jpg,person,0.3085,Predicted detection; compare with ground truth to verify
+000000000049.jpg,horse,0.2965,Predicted detection; compare with ground truth to verify
+000000000049.jpg,person,0.2949,Predicted detection; compare with ground truth to verify
+000000000061.jpg,No detection,,Model produced no detections

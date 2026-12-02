@@ -1,0 +1,5 @@
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+python-multipart
+ultralytics==8.4.225
+Pillow

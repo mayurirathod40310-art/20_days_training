@@ -101,7 +101,7 @@ async def predict(
         if len(contents) > MAX_FILE_SIZE:
             raise HTTPException(
                 status_code=413,
-                detail="Image size must not exceed 10 MB"
+                detail="Image size must not exceed 4 MB"
             )
 
         image = Image.open(io.BytesIO(contents))

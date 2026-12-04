@@ -1,0 +1,55 @@
+2026-12-04 11:15:08,134 | INFO | capstone | Day 18 logging test successful
+2026-12-04 11:19:23,931 | INFO | capstone | Loading YOLO model
+2026-12-04 11:19:24,105 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 11:19:24,216 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 11:19:29,358 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 11:19:29,360 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_111929_321817_annotated.jpg
+2026-12-04 11:19:29,360 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_111929_321817.json
+2026-12-04 11:30:14,512 | INFO | capstone | Starting Day 18 Capstone API
+2026-12-04 11:30:14,513 | INFO | capstone | Loading YOLO model
+2026-12-04 11:30:14,568 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 11:33:32,625 | INFO | capstone | API received image: car.jpg
+2026-12-04 11:33:32,625 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 11:33:35,621 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 11:33:35,623 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_113335_604950_annotated.jpg
+2026-12-04 11:33:35,624 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_113335_604950.json
+2026-12-04 16:59:07,455 | INFO | capstone | Loading YOLO model
+2026-12-04 16:59:07,656 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 16:59:07,668 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 16:59:07,875 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 16:59:07,875 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_165907_867067_annotated.jpg
+2026-12-04 16:59:07,876 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_165907_867067.json
+2026-12-04 19:50:10,956 | INFO | capstone | Capstone API shutting down
+2026-12-04 19:50:27,698 | INFO | capstone | Starting Day 18 Capstone API
+2026-12-04 19:50:27,699 | INFO | capstone | Loading YOLO model
+2026-12-04 19:50:27,816 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 19:51:33,588 | INFO | capstone | Loading YOLO model
+2026-12-04 19:51:33,829 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 19:51:33,851 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 19:51:34,225 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 19:51:34,225 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_195134_197853_annotated.jpg
+2026-12-04 19:51:34,225 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_195134_197853.json
+2026-12-04 19:52:35,261 | INFO | capstone | Loading YOLO model
+2026-12-04 19:52:35,439 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 19:52:35,449 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 19:52:35,641 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 19:52:35,641 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_195235_632604_annotated.jpg
+2026-12-04 19:52:35,642 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_195235_632604.json
+2026-12-04 20:00:16,071 | INFO | capstone | Capstone API shutting down
+2026-12-04 20:00:25,373 | INFO | capstone | Starting Day 18 Capstone API
+2026-12-04 20:00:25,374 | INFO | capstone | Loading YOLO model
+2026-12-04 20:00:25,472 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 20:00:25,579 | INFO | capstone | Capstone API shutting down
+2026-12-04 20:00:34,396 | INFO | capstone | Starting Day 18 Capstone API
+2026-12-04 20:00:34,396 | INFO | capstone | Loading YOLO model
+2026-12-04 20:00:34,456 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 21:21:11,267 | INFO | capstone | Capstone API shutting down
+2026-12-04 21:21:34,754 | INFO | capstone | Starting Day 18 Capstone API
+2026-12-04 21:21:34,757 | INFO | capstone | Loading YOLO model...
+2026-12-04 21:21:34,878 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 21:22:43,113 | INFO | capstone | Loading YOLO model...
+2026-12-04 21:22:43,291 | INFO | capstone | YOLO model loaded successfully
+2026-12-04 21:22:43,332 | INFO | capstone | Starting inference for car.jpg
+2026-12-04 21:22:43,612 | INFO | capstone | Inference completed: 1 detections
+2026-12-04 21:22:43,613 | INFO | capstone | Annotated image saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_212243_583509_annotated.jpg
+2026-12-04 21:22:43,614 | INFO | capstone | JSON result saved: C:\Users\USER VICTUS\OneDrive\Desktop\PugArch_20_days_training\CSV_Row_Counter\Day_18_Capstone_Integration\results\car_20261204_212243_583509.json

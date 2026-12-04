@@ -1,0 +1,18 @@
+{
+    "filename": "car.jpg",
+    "total_detections": 1,
+    "detections": [
+        {
+            "class_name": "car",
+            "confidence": 0.9086,
+            "bbox": [
+                172.32,
+                199.03,
+                600.1,
+                400.94
+            ]
+        }
+    ],
+    "annotated_image": "C:\\Users\\USER VICTUS\\OneDrive\\Desktop\\PugArch_20_days_training\\CSV_Row_Counter\\Day_18_Capstone_Integration\\results\\car_20261204_113335_604950_annotated.jpg",
+    "result_json": "C:\\Users\\USER VICTUS\\OneDrive\\Desktop\\PugArch_20_days_training\\CSV_Row_Counter\\Day_18_Capstone_Integration\\results\\car_20261204_113335_604950.json"
+}
